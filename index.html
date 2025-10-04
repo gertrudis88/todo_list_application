@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List Application</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap" rel="stylesheet">
+
+
+    <!-- Style -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <!-- Hiro Section start -->
+    <section class="hero">
+
+        <!-- Kotak utama -->
+        <div class="content-box">
+            <h1>Todo List</h1>
+
+        <!-- form input -->
+        <form action="" class="add">
+            <input type="text" placeholder="Add a todo..." required>
+            <input type="date" required>
+            <button type="submit">+</button>
+        </form>
+        
+        <!-- tombol filter & delete -->
+        <div class="tombol">
+            <button class="filter">FILTER</button>
+            <button class="delete-all">DELETE ALL</button>
+        </div>
+
+        <!-- tabel daftar to-do -->
+        <table class="todo-table">
+            <thead>
+                <tr>
+                    <th>TASK</th>
+                    <th>DUE DATE</th>
+                    <th>STATUS</th>
+                    <th>ACTION</th>
+                </tr>
+            </thead>
+            <tbody id=""task-body">
+                <!-- Data task akan masuk ke sini -->
+                <tr class="empty-row">
+                    <td colspan="4">No task found</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </section>
+    <!-- Hiro Section end -->
+
+    <!-- My Javascript -->
+    <script src="js/script.js"></script>
+
+
+</body>
+</html>
